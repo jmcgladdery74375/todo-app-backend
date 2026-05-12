@@ -3,8 +3,6 @@ from uuid import UUID, uuid7
 from fastapi import FastAPI, HTTPException, status
 from pydantic import BaseModel
 
-foo
-
 
 class Todo(BaseModel):
     id: UUID
